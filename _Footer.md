@@ -1,0 +1,1 @@
+**ZidniryiΩ(Omega)** visit my site in : [myStite[0]](http://jooinfoo.com/) [mySite[1]](http://kolabsit.com/)
